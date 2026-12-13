@@ -1,4 +1,4 @@
-(ns day-01)
+(ns aoc2026.day01)
 
 (def nums (->> "day-01-input.txt"
                clojure.java.io/resource
